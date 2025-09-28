@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Refaktoryzacja formularza</string>
+    <string name="login">Podaj login: </string>
+    <string name="haslo">Podaj hasło: </string>
+</resources>
